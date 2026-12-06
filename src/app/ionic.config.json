@@ -1,0 +1,7 @@
+{
+  "name": "reto-angular",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
